@@ -1,0 +1,32 @@
+<?php
+
+global $_MODULE;
+$_MODULE = [];
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_a2df5df4074bca443ee3e63df8df8c98'] = 'Mostra Corrieri';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_0a6fb4b643cab7d6096a90e1c8b3d4ce'] = 'Mostra il corriere nella lista degli ordini con possibilità di filtrare e ricercare gli ordini in base alla spedizione scelta dal cliente.';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_f4f70727dc34561dfde1a3c529b6205c'] = 'Configurazione';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_b43c9180b12df9f2852f25f2bc414627'] = 'Mostra in lista ordini';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_00d23a76e43b46dae9ec7aa9dcbebb32'] = 'Abilitato ';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_b9f5c797ebbf55adccdd8539a65a0241'] = 'Disabilitato';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_ff60ba668654965044589bfb3880bf4e'] = 'Mostra in anteprima ordine';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_41c30653f8a4dd3391ef0a2ce766ba67'] = 'Mette in evidenza il corriere e informazioni di spedizione nell\'anteprima rapida dell\'ordine.';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_218898578d5a384fc674b48c552f1dca'] = 'Evidenza il correre';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_b4587a10be205793b4173e91222798e4'] = 'Evidenza nella gestione ordine la spedizione scelta dal cliente';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_c9cc8cce247e49bae79f15173ce97354'] = 'Salva';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_1d6af794b2599c1407a83029a09d1ecf'] = 'Corrieri';
+$_MODULE['<{tec_carriers}prestashop>tec_carriers_b37df7668991acc569df77195bf1d827'] = 'Ricerca Corriere';
+$_MODULE['<{tec_carriers}prestashop>copyright_948a2e3548aaf7f9941a3192fa607d51'] = ' Credits';
+$_MODULE['<{tec_carriers}prestashop>copyright_f32af624cf9b69880166c492757ea91c'] = 'Moduli PrestaShop';
+$_MODULE['<{tec_carriers}prestashop>copyright_bb0753bfcd40d437efac5cad0b16eee4'] = 'Forniamo soluzioni personalizzate per aiutarti a sviluppare la tua attività online';
+$_MODULE['<{tec_carriers}prestashop>copyright_2434b895cd68fd06b5db048941cc503a'] = 'Tecnoacquisti.com® è specializzato nell\'aiutare le imprese a vendere i propri prodotti online con sistemi moderni e affidabili.';
+$_MODULE['<{tec_carriers}prestashop>copyright_4c4e11b55bcd88ee46b8196d78f6e023'] = 'Siamo partner PrestaShop e sviluppiamo moduli, servizi e soluzioni per qualsiasi tua esigenza.';
+$_MODULE['<{tec_carriers}prestashop>copyright_1741ec6ed69cf571adac9eeb641c4f87'] = 'Assistenza';
+$_MODULE['<{tec_carriers}prestashop>copyright_04a14c4bfab97f16089cde138d3b9476'] = 'Check-UP';
+$_MODULE['<{tec_carriers}prestashop>copyright_affa9089ac0a7a008631522d445df967'] = 'Hosting PrestaShop';
+$_MODULE['<{tec_carriers}prestashop>copyright_fd22b349b10c8a5c59ec7d07450e6840'] = 'Tecnoacquisti.com® è un marchio registrato Arte e Informatica';
+$_MODULE['<{tec_carriers}prestashop>order_previews_d97177d8b747175a323bd18ec145c31d'] = 'Spedito con';
+$_MODULE['<{tec_carriers}prestashop>order_previews_f6c2bb67f650b9410cadae95a9ea2347'] = 'Da spedire con';
+$_MODULE['<{tec_carriers}prestashop>order_previews_2205dc082ba550b67ad71e3e2241d9a6'] = 'Tracking';
+$_MODULE['<{tec_carriers}prestashop>order_top_d97177d8b747175a323bd18ec145c31d'] = 'Spedito con';
+$_MODULE['<{tec_carriers}prestashop>order_top_f6c2bb67f650b9410cadae95a9ea2347'] = 'Da spedire con';
+$_MODULE['<{tec_carriers}prestashop>order_top_2205dc082ba550b67ad71e3e2241d9a6'] = 'Tracking';

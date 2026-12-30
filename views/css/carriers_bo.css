@@ -1,0 +1,26 @@
+/**
+*  2009-2023 Arte e Informatica
+*  For support feel free to contact us on our website at http://www.arteinformatica.eu
+*
+*  @author    Arte e Informatica <admin@arteinformatica.eu>
+*  @copyright 2009-2023 Arte e Informatica
+*  @version   1.0.0
+*  @license   MIT
+*
+*/
+
+.top-carriers-order {
+    padding: 10px;
+    background: #0c7345;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 120%;
+    color: #fff;
+    font-weight: 600;
+}
+
+.carrriers-previews {
+    padding: 10px;
+    background: #f5f5d2;
+}

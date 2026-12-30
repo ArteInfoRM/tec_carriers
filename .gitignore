@@ -1,0 +1,15 @@
+/dist/
+*.zip
+/config*.xml
+/.env*
+*.log
+*.bak
+*.pem
+*.key
+*.sql
+.DS_Store
+/.idea/
+/.vscode/
+/compliance-internal/
+/sbom.cdx.json
+license_certificate_*.txt
